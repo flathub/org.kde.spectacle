@@ -55,8 +55,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/plasma/6.8.3/kpipewire-6.8.3.tar.xz",
-                    "sha256": "6b3175c928322e2084f8c40e51c05c24e3823b05195ff6de7db27c130a19c12f",
+                    "url": "https://download.kde.org/stable/plasma/6.8.4/kpipewire-6.8.4.tar.xz",
+                    "sha256": "46ac2f7ddb4e2b4ea7580174cc52341b0702904a4e40edfc6e3aad5d859f52ce",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8761,
@@ -75,8 +75,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/plasma/6.8.3/layer-shell-qt-6.8.3.tar.xz",
-                    "sha256": "af3e56be10eb95a5993600449d6c811a08d491f7905c40a1203040b5baf98f9e",
+                    "url": "https://download.kde.org/stable/plasma/6.8.4/layer-shell-qt-6.8.4.tar.xz",
+                    "sha256": "56a82dfa65ac139561bc27c68768746ba4ad521eb85112b3c41308bf301c9130",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8761,
@@ -225,8 +225,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/plasma/6.8.3/spectacle-6.8.3.tar.xz",
-                    "sha256": "2c412a5e3bd4ecfc5a0a251acb04876030acc6224e08973b0d980d3611b4cb59",
+                    "url": "https://download.kde.org/stable/plasma/6.8.4/spectacle-6.8.4.tar.xz",
+                    "sha256": "4418a8b7e0fafcbf3360c9d431804be812abb22ee6f3e5eacba94c5a611db419",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8761,
